@@ -31,3 +31,9 @@ let은 여러번 가능 + 블록 영역
 
 
 Promise의 then 지옥이 계속될 경우, async와 await을 쓰면 된다.
+
+
+대신 async await의 주의사항 : catch를 통해 오류를 잡아내야함
+
+try{} catch(error){
+console.error(error)};
