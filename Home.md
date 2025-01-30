@@ -37,3 +37,11 @@ Promise의 then 지옥이 계속될 경우, async와 await을 쓰면 된다.
 
 try{} catch(error){
 console.error(error)};
+
+m.set('a','b')
+Map(1) {'a' => 'b'}
+m.set('c','d')
+Map(2) {'a' => 'b', 'c' => 'd'}
+m.get('a')
+'b'
+map과 set / key의 자료형 제약이 적다 ( 객체도 가능 )
