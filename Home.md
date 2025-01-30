@@ -21,3 +21,8 @@ Node는
 
 
 
+이벤트 루프: 호출스택 백그라운드 태스크큐
+
+ex) Promise의 then / setTimeout
+
+
