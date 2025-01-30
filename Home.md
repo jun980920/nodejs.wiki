@@ -25,4 +25,9 @@ Node는
 
 ex) Promise의 then / setTimeout
 
+var은 함수 영역
+const 는 1번만 = 가능. + 블록 영역
+let은 여러번 가능 + 블록 영역
 
+
+Promise의 then 지옥이 계속될 경우, async와 await을 쓰면 된다.
